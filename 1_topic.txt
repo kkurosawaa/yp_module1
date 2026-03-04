@@ -1,0 +1,2 @@
+sudo docker exec -it kafka-0 kafka-topics.sh --create --topic example-topic-name --bootstrap-server localhost:9092 --partitions 3 --replication-factor 3
+sudo docker exec -it kafka-0 kafka-topics.sh --describe --topic example-topic-name --bootstrap-server localhost:9092
